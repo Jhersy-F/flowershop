@@ -1,0 +1,11 @@
+<div class="flex h-screen bg-gray-50 font-sans">
+  <app-sidebar class="hidden md:flex flex-shrink-0" />
+  
+  <div class="flex-1 flex flex-col min-w-0 overflow-hidden">
+    <app-topbar />
+    
+    <main class="flex-1 overflow-auto p-6">
+      <router-outlet />
+    </main>
+  </div>
+</div>
